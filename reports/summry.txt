@@ -1,0 +1,35 @@
+# E-Commerce Sales Analysis - Executive Summary
+
+## Key Findings
+
+### 1. Revenue Performance
+- Total Revenue: ₹1,552,071
+- Top Category: Butchers (₹39,221)
+- Growth: Seasonal patterns identified
+
+![Category Performance](../visualization/category_performance.png)
+
+### 2. Seasonal Trends
+- Peak months: April, July, October
+- Q2 and Q4 show 20-30% sales increase
+
+![Monthly Trends](../visualization/monthly_trends.png)
+
+### 3. Customer Preferences
+- Payment: Balanced across Cash, Digital, Credit
+- Channel: Online dominates
+- Peak days: Wednesday, Sunday
+
+![Payment Distribution](../visualization/payment_methods.png)
+
+## Strategic Recommendations
+
+1. Stock top categories 25% more before peak months
+2. Allocate 30% marketing budget to April, July, October
+3. Maintain equal support for all payment methods
+4. Optimize online shopping experience
+
+## Next Steps
+- Customer segmentation analysis
+- Predictive sales modeling
+- Interactive dashboard development
