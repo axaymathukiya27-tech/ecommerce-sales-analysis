@@ -223,40 +223,6 @@ jupyter notebook
 - Communicating technical findings to non-technical stakeholders
 - Strategic thinking and prioritization
 
----
-
-## 📉 Limitations & Future Work
-
-### Current Limitations
-1. **No customer demographics** (age, gender, location details)
-2. **No marketing campaign data** (cannot measure ROI)
-3. **No cost data** (COGS) - revenue-only analysis
-4. **Limited time period** (3 years of data)
-
-### Proposed Future Enhancements
-
-#### Phase 1: Advanced Analytics
-- Customer Lifetime Value (CLV) modeling
-- Market Basket Analysis (product associations)
-- Predictive sales forecasting (ARIMA, Prophet)
-- Customer churn prediction
-
-#### Phase 2: Machine Learning
-- Customer segmentation (K-means clustering)
-- Price optimization algorithms
-- Personalized recommendation engine
-- Anomaly detection for fraud prevention
-
-#### Phase 3: Interactive Dashboards
-- Real-time sales monitoring (Tableau/Power BI)
-- Automated weekly/monthly reporting
-- Executive KPI dashboard
-
----
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/axaymathukiya27/ecommerce-sales-analysis/issues).
 
 ---
 
@@ -267,10 +233,11 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 📍 Rajkot, Gujarat, India
 
 **Get in Touch:**
-- 📧 Email: [axaymathukiya27@gmail.com](mailto:axaymathukiya27@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/axay-mathukiya-a6989b308](https://linkedin.com/in/axay-mathukiya-a6989b308)
-- 🐙 GitHub: [github.com/axaymathukiya27](https://github.com/axaymathukiya27)
-- 💻 Portfolio: [Add your portfolio link here if you have one]
+## 📬 Get in Touch
+
+- 💼 **LinkedIn:** [linkedin.com/in/axay-mathukiya-a6989b308](https://www.linkedin.com/in/axay-mathukiya-a6989b308/)  
+- 🐙 **GitHub:** [github.com/axaymathukiya27-tech](https://github.com/axaymathukiya27-tech)  
+- 🌐 **Live Portfolio Website:** https://auronex-portfolio.vercel.app  
 
 **Open to:**
 - Freelance data analytics projects
@@ -301,6 +268,3 @@ If you found this project helpful or interesting:
 - 📢 Share it with others who might benefit
 - 💬 Provide feedback or suggestions
 
----
-
-**Last Updated:** October 2025
